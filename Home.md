@@ -1,2 +1,2 @@
 Welcome to the SoftwareDevCS483 wiki!
-![](./Flowchart_Project.png)
+![](../Flowchart_Project.png)
